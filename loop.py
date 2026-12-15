@@ -495,7 +495,7 @@ def main():
         elif args.backend == "anthropic": args.model = "claude-sonnet-4-6"
         elif args.backend == "cerebras": args.model = "qwen-3.8-27b"
         elif args.backend == "claudecode": args.model = "claude-mythos-5-1"
-        elif args.backend == "codex": args.model = "gpt-6-astra"
+        elif args.backend == "codex": args.model = "gpt-6.3-astra"
         else: sys.exit("--model required for openai")
     if args.backend == "llama" or args.backend_b == "llama":
         if not health(LLAMA): sys.exit("llama-server not up on %s" % LLAMA)
